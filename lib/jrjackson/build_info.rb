@@ -1,7 +1,7 @@
 module JrJackson
   module BuildInfo
     def self.version
-      '0.5.6'
+      '0.5.7'
     end
 
     def self.release_date
