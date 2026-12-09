@@ -5,7 +5,7 @@ module JrJackson
     end
 
     def self.release_date
-      '2026-10-28'
+      '2026-12-09'
     end
 
     def self.files
