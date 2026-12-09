@@ -13,7 +13,7 @@ module JrJackson
     end
 
     def self.jackson_version
-      '2.21.8'
+      '2.21.9'
     end
 
     def self.jackson_annotations_version
