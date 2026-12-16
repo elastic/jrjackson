@@ -1,3 +1,6 @@
+## 0.5.8
+  Upgrade jackson and jackson-databind to v2.21.10
+
 ## 0.5.7
   Upgrade jackson and jackson-databind to v2.21.9
 
