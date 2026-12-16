@@ -1,11 +1,11 @@
 module JrJackson
   module BuildInfo
     def self.version
-      '0.5.8'
+      '0.5.7'
     end
 
     def self.release_date
-      '2026-12-09'
+      '2026-12-16'
     end
 
     def self.files
