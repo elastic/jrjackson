@@ -21,7 +21,7 @@ module JrJackson
     end
 
     def self.jackson_databind_version
-      '2.21.9'
+      '2.21.10'
     end
 
     def self.jar_version
