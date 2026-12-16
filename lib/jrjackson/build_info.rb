@@ -1,7 +1,7 @@
 module JrJackson
   module BuildInfo
     def self.version
-      '0.5.7'
+      '0.5.8'
     end
 
     def self.release_date
@@ -21,7 +21,7 @@ module JrJackson
     end
 
     def self.jackson_databind_version
-      '2.21.10'
+      '2.21.9'
     end
 
     def self.jar_version
